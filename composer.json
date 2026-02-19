@@ -1,0 +1,28 @@
+{
+  "name": "givanz/hostavy",
+  "description": "Hostavy",
+  "type": "project",
+  "keywords": [
+    "cms",
+    "builder",
+    "drag-drop",
+    "ecommerce",
+    "blog"
+  ],
+  "homepage": "https://www.hostavy.com/",
+  "license": "AGPL-3.0-or-later",
+  "support": {
+    "issues": "https://github.com/givanz/Hostavy/issues",
+    "forum": "https://github.com/givanz/Hostavy/discussions",
+    "wiki": "https://github.com/givanz/Hostavy/wiki",
+    "source": "https://github.com/givanz/Hostavy/releases",
+    "docs": "https://docs.hostavy.com/"
+  },
+  "config": {
+    "vendor-dir": "./vendor/"
+  },
+  "require": {
+    "php": ">=7.4.0",
+    "webonyx/graphql-php": "^15.14"
+  }
+}
